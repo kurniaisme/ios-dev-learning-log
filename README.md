@@ -68,3 +68,49 @@ Logbook perjalanan belajar pemrograman Swift & pengembangan iOS secara bertahap 
 - [x] Berhasil menggunakan fitur `Option + Click` di Xcode untuk memeriksa tipe data.
 - [x] Berhasil memperbaiki kode pada Mini Challenge.
 - [x] Berhasil menyelesaikan Case Study dan menjawab pertanyaan analisis.
+
+
+
+## Day 3: Operators (Arithmetic, Comparison, dan Logical)
+
+### A. Learning Objectives
+- **Apa yang dipelajari:** Manipulasi angka dan penyusunan ekspresi logika menggunakan *Arithmetic Operators* (termasuk modulo `%`), *Compound Assignment Operators* (`+=`, `-=`, `*=`, `/=`), *Comparison Operators* (`==`, `!=`, `>`, `<`, `>=`, `<=`), dan *Logical Operators* (`&&`, `||`, `!`).
+- **Mengapa penting:** Aplikasi iOS membutuhkan logika pengambilan keputusan (seperti validasi *password*, kecukupan saldo, dan syarat promo) yang seluruhnya dibangun menggunakan kombinasi operator perbandingan dan logika.
+- **Target kemampuan:** Menghitung sisa bagi (*modulo*), membandingkan dua nilai untuk menghasilkan `Bool`, serta menggabungkan beberapa syarat logika dengan urutan evaluasi yang tepat menggunakan tanda kurung `(...)`.
+
+### B. Concept Explanation
+1. **Arithmetic & Compound Assignment Operators:**
+   - **Remainder / Modulo (`%`):** Menghasilkan sisa hasil pembagian dua bilangan bulat `Int` (contoh: `10 % 3` menghasilkan `1`). Berguna untuk mendeteksi bilangan genap/ganjil (`angka % 2 == 0`) atau konversi satuan waktu.
+   - **Pembagian `Int`:** Membagi dua `Int` membuang angka di belakang koma tanpa pembulatan (`7 / 2` menghasilkan `3`).
+   - **Compound Assignment (`+=`, `-=`, `*=`, `/=`):** Penulisan ringkas untuk memperbarui nilai variabel secara langsung (contoh: `saldo -= 15000`).
+2. **Comparison Operators:**
+   - Membandingkan dua nilai bertipe sama dan selalu mengembalikan `Bool` (`true` atau `false`).
+   - **Perbedaan Krusial:** `=` (satu tanda) berfungsi mengisi nilai (*assignment*), sedangkan `==` (dua tanda) berfungsi membandingkan nilai (*comparison*).
+3. **Logical Operators:**
+   - **`&&` (AND):** Mengembalikan `true` hanya jika **semua** kondisi bernilai `true`.
+   - **`||` (OR):** Mengembalikan `true` jika **minimal salah satu** kondisi bernilai `true`.
+   - **`!` (NOT):** Membalikkan nilai `Bool` (`!true` menjadi `false`, dan sebaliknya).
+
+### C. Hands-on & Mini Challenge
+- **Eksperimen Playground (`Day3_Operators`):**
+  - Mengonversi total detik (`135`) menjadi format menit dan sisa detik menggunakan kombinasi `/` dan `%`.
+  - Membangun logika peringatan baterai lemah `(bateraiPersen <= 20) && !sedangDicas`.
+- **Perbaikan Mini Challenge:**
+  - Mengganti operator *assignment* `=` menjadi operator perbandingan `==` pada pengecekan `passwordInput == passwordTersimpan`.
+
+### D. Case Study: Sistem Validasi Promo Ongkir Gratis
+- **Implementasi:** Membuat aturan validasi kelayakan voucher gratis ongkir berdasarkan minimal belanja (`>= 100000`), status keanggotaan/pesanan pertama, dan status keamanan akun.
+- **Penerapan Teknis:** Mengelompokkan logika `||` dengan tanda kurung agar dievaluasi lebih dulu sebelum digabung dengan syarat lainnya: `(totalBelanja >= 100000) && (isMemberVIP || isPesananPertama) && !isAkunSuspended`, lalu menguji perubahan output dari `true` menjadi `false` dengan mengubah nilai `isPesananPertama`.
+
+### E. Code Review & Evaluasi Day 3
+1. **Mini Challenge (Koreksi Logika `||` vs `&&`):** Penggantian `=` ke `==` sudah tepat. Namun untuk validasi *login*, penggunaan `||` berisiko meloloskan pengguna dengan *password* salah selama `percobaanGagal < 3` masih `true`. Syarat *login* wajib menggunakan `&&` agar kedua kondisi terpenuhi bersamaan: `(passwordInput == passwordTersimpan) && (percobaanGagal < 3)`.
+2. **Case Study:** Pengelompokan tanda kurung, penggunaan negasi `!isAkunSuspended`, serta pengujian skenario kasus berjalan sangat akurat.
+3. **Knowledge Assessment:**
+   - Hasil dari `17 % 5` adalah `2` dan `20 % 4` adalah `0`.
+   - Operator `%` tidak tersedia untuk `Double` karena pembagian desimal menghitung hingga ke pecahan terkecil sehingga tidak menyisakan sisa bagi bilangan bulat (di Swift, sisa bagi desimal menggunakan metode `.truncatingRemainder(dividingBy:)`).
+
+### F. Mastery Checklist
+- [x] Memahami perbedaan fungsi `=`, `==`, dan `!=`.
+- [x] Mampu menggunakan operator modulo (`%`) untuk mencari sisa pembagian.
+- [x] Mampu menggabungkan beberapa kondisi menggunakan `&&`, `||`, dan `!`.
+- [x] Berhasil menyelesaikan Mini Challenge, Case Study, dan pertanyaan analisis.
