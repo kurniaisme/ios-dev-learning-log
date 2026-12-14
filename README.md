@@ -16,7 +16,7 @@
 | **Day 7** | **Arrays (Koleksi Data Berurutan)** | *Zero-based indexing*, operasi mutasi (`.append()`, `.insert()`, `.remove(at:)`), `.count`, `.isEmpty`, dan pencegahan crash *Index out of range*. | Pelacak riwayat pengeluaran harian (menghitung total & menyaring pengeluaran besar). | ✅ |
 | **Day 8** | **Dictionaries (Koleksi Key-Value)** | Struktur `[Key: Value]`, keunikan *Key*, sifat *unordered*, menghapus entri dengan `nil`, dan nilai cadangan aman `??`. | Manajemen keranjang belanja berbasis SKU (akumulasi kuantitas & total jenis barang). | ✅ |
 | **Day 9** | **Sets & Tuples** | Koleksi unik `Set<T>` tanpa duplikat, operasi himpunan (`.intersection()`, `.union()`, `.subtracting()`), serta pengelompokan & *destructuring* `Tuple`. | Sistem validasi mata kuliah prasyarat mahasiswa dengan pengembalian *Named Tuple*. | ✅ |
-| **Day 10** | **Problem Solving, Debugging & Capstone Fase 1** | Klasifikasi *Compile-Time*, *Runtime*, & *Logic Error*, *4-step problem solving*, pelacakan `.enumerated()`, dan integrasi seluruh struktur dasar. | *Mini Challenge* kelayakan promo kategori & *Capstone* validasi pesanan kafe (dalam tahap *remedial* mandiri). | 🔄 |
+| **Day 10** | **Problem Solving, Debugging & Capstone Fase 1** | Klasifikasi *Compile-Time*, *Runtime*, & *Logic Error*, *4-step problem solving*, pelacakan `.enumerated()`, dan integrasi seluruh struktur dasar. | *Mini Challenge* kelayakan promo kategori & *Capstone* sistem cek stok gudang dan validasi pesanan kafe. | ✅ |
 
 ---
 
