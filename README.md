@@ -24,4 +24,4 @@
 
 | Hari | Topik Utama | Konsep & Praktik Kunci | Mini Project / Case Study | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **Day 11** | **Optionals (`nil`, `if let`, dan `??`)** | Tipe Optional (`String?`, `Int?`), makna `nil`, *safe unwrapping* dengan *Optional Binding* (`if let` & *shorthand syntax*), *Nil-Coalescing* (`??`), dan menghindari *force unwrap* (`!`). | *Hands-on* perhitungan diskon voucher Optional & sistem pelacakan status nomor resi paket. | 🔄 |
+| **Day 11** | **Optionals (`nil`, `if let`, dan `??`)** | Tipe Optional (`String?`, `Int?`), makna `nil`, *safe unwrapping* dengan *Optional Binding* (`if let` & *shorthand syntax*), *Nil-Coalescing* (`??`), dan menghindari *force unwrap* (`!`). | *Hands-on* perhitungan diskon voucher Optional & sistem pelacakan status nomor resi paket. | ✅ |
