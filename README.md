@@ -25,3 +25,4 @@
 | Hari | Topik Utama | Konsep & Praktik Kunci | Mini Project / Case Study | Status |
 | :--- | :--- | :--- | :--- | :---: |
 | **Day 11** | **Optionals (`nil`, `if let`, dan `??`)** | Tipe Optional (`String?`, `Int?`), makna `nil`, *safe unwrapping* dengan *Optional Binding* (`if let` & *shorthand syntax*), *Nil-Coalescing* (`??`), dan menghindari *force unwrap* (`!`). | *Hands-on* perhitungan diskon voucher Optional & sistem pelacakan status nomor resi paket. | ✅ |
+| **Day 12** | **Guard Statements & Optional Chaining (`guard let`, `?.`)** | Pola *early exit* dengan `guard` & `guard let`, perbedaan cakupan variabel `guard let` vs `if let`, serta *Optional Chaining* (`?.`). | *Mini Challenge* pengiriman pesan aman & *Case Study* validasi sesi *login* bertingkat. | ✅ |
